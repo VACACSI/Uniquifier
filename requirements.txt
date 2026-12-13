@@ -1,0 +1,7 @@
+Pillow>=10.0.0
+imageio-ffmpeg>=0.5.1
+piexif>=1.1.3
+numpy>=2
+ffmpeg-python==0.2.0
+opencv-python-headless==5.0.0.93
+rich>=13.0.0

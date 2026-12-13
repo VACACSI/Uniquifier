@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Локальный ffmpeg и рабочий медиа-контент (input/output, bg, music, manifest)
+bin/
+media/
+
+# Инструменты окружения
+.mimosa/
