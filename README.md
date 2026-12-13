@@ -10,9 +10,12 @@ Batch-process photos and videos on Windows, or assemble short clips from videos 
 
 ## Get started
 
-1. Install **Python 3.10 or later** and download or clone this repository.
-2. Run `start_en.bat` for English or `start_ru.bat` for Russian. The first run needs internet access to download the required packages, FFmpeg, and FFprobe if needed.
-3. Put your files in `media/photo/input/` or `media/video/input/`, select **Photos** or **Videos**, and choose a strength level. Find the results in the corresponding `output/` folder.
+1. Install **Python 3.10 or later**. Clone this repository or download and extract the ZIP.
+2. Open the folder that contains `start_en.bat`. Put photos in `media/photo/input/` and videos in `media/video/input/`.
+3. Run `start_en.bat` for English or `start_ru.bat` for Russian. The first run needs internet access to download the required packages, FFmpeg, and FFprobe if needed.
+4. Enter **1** for photos or **2** for videos, then choose a strength level. Look for your results in `media/photo/output/` or `media/video/output/`.
+
+Use `media/bg/` for backgrounds and `media/music/` for music when using the corresponding legacy options.
 
 ## Command-line examples
 

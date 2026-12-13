@@ -4,9 +4,18 @@ __pycache__/
 .venv/
 venv/
 
-# Локальный ffmpeg и рабочий медиа-контент (input/output, bg, music, manifest)
+# Local FFmpeg binaries and user media. Track only the folder placeholders.
 bin/
-media/
+/media/**
+!/media/photo/
+!/media/photo/input/
+!/media/photo/output/
+!/media/video/
+!/media/video/input/
+!/media/video/output/
+!/media/bg/
+!/media/music/
+!/media/**/.gitkeep
 
 # Инструменты окружения
 .mimosa/
