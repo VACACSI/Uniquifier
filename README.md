@@ -30,3 +30,7 @@ From the project folder in PowerShell, using your own filenames:
 ```
 
 Run `.\start_en.bat --help` for batch options or `.\start_en.bat creator --help` for clip assembly options.
+
+## License
+
+[MIT License](LICENSE)
